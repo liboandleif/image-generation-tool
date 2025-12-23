@@ -1,0 +1,47 @@
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图片生成工具</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="upload-section">
+                    <h3>图片上传</h3>
+                    <button id="upload-btn">+ 上传图片</button>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                    <button id="delete-image">删除图片</button>
+                    <p>支持 .jpg 等格式</p>
+                </div>
+                <div class="settings-section">
+                    <h3>字母设置</h3>
+                    <label>宽度：</label><input type="number" id="width" value="80"><br>
+                    <label>高度：</label><input type="number" id="height" value="40"><br>
+                    <label>位置：</label>
+                    <select id="position">
+                        <option value="external">图片外部</option>
+                        <option value="internal">图片内部</option>
+                    </select><br>
+                </div>
+                <div class="text-section">
+                    <h3>字幕内容</h3>
+                    <textarea id="text-area" rows="5" placeholder="输入多行文字..."></textarea>
+                </div>
+            </div>
+            <div class="right-panel">
+                <h3>预览</h3>
+                <canvas id="preview-canvas"></canvas>
+            </div>
+        </div>
+        <div class="bottom-buttons">
+            <button id="clear">清除文字</button>
+            <button id="download">下载图片</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
